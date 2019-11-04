@@ -1,1 +1,1 @@
-Welcome to the Proyecto-Integrado wiki!
+Bienvenido a la wiki de mi Proyecto-Integrado!
